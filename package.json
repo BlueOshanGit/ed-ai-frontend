@@ -1,0 +1,26 @@
+{
+  "name": "app",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 5000",
+    "build": "next build",
+    "start": "next start -p 5000"
+  },
+  "dependencies": {
+    "aws-amplify": "^6.15.5",
+    "axios": "^1.10.0",
+    "jspdf": "^3.0.1",
+    "jspdf-autotable": "^5.0.2",
+    "lucide-react": "^0.525.0",
+    "next": "15.3.5",
+    "notistack": "^3.0.2",
+    "psl": "^1.15.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-google-charts": "^5.2.1"
+  },
+  "devDependencies": {
+    "cross-env": "^7.0.3"
+  }
+}
